@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2027新年ARK SG团队 Retreat</title>
-<meta name="claude:search" content="ARK SG 团队 2027 新年 Retreat 行程页：越南岘港与会安，1月1日至4日，四天三晚。可查看行程总览、签证与入境准备、天气与着装提醒、每日时间表、酒店住宿、航班与用车。白底墨绿的摄影画册风格，配有酒店、佛手金桥、竹篮船、会安古镇与河上游船的实景照片。也可称为团队旅行行程单、itinerary、offsite schedule。">
+<meta name="claude:search" content="ARK SG 团队 2027 新年 Retreat 行程页：越南岘港与会安，1月1日至4日，四天三晚。可查看行程总览、签证与入境准备、注意事项、天气与着装提醒、每日时间表、酒店住宿、航班与用车。白底墨绿的摄影画册风格，配有酒店、佛手金桥、竹篮船、会安古镇与河上游船的实景照片。也可称为团队旅行行程单、itinerary、offsite schedule。">
 <meta name="robots" content="noindex,nofollow">
 <meta property="og:title" content="2027新年ARK SG团队 Retreat">
 <meta property="og:description" content="越南岘港 &amp; 会安 · 2027年1月1日—1月4日 · 四天三晚">
@@ -63,6 +63,11 @@ dt{color:var(--soft)}
 .visa .main li{border-color:#ffffff40}.visa li:last-child{border-bottom:1px solid #1e262326}
 .visa li small{display:block;font-weight:400}.visa p{font-size:15px;margin-top:8px}
 small a{color:inherit}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:32px}
+.notes dt{color:var(--ink);font-weight:600;border-top:1px solid var(--line);padding-top:12px;margin-top:14px}
+.notes dd{font-size:15px;color:#3d4743;overflow-wrap:anywhere}.notes a{color:inherit}
+footer{margin-top:clamp(56px,8vw,110px);background:var(--stone);padding-block:28px}
+footer .cr{margin:0;color:var(--soft)}footer a{color:inherit}
 .wx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px}
 .wx div{border-top:1px solid var(--line);padding:16px 0}
 .wx strong{display:block;font:500 clamp(28px,3vw,38px)/1.4 var(--serif);white-space:nowrap}
@@ -96,7 +101,7 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
 .last{margin-top:clamp(64px,9vw,128px);padding:0;background:var(--deep);color:#fff}
 .last img{height:clamp(220px,36vw,460px)}
 .last .in{padding-block:clamp(40px,6vw,80px)}
-.last dt,.last .cr,.last .cr a{color:#c3cec8}
+.last dt,.last .cr{color:#c3cec8}
 .fly{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,6vw,96px);margin-top:28px}
 .fly>div{border-top:1px solid #ffffff66;padding-top:18px}
 .route{display:grid;grid-template-columns:auto minmax(20px,1fr) auto;gap:16px;align-items:center;margin-top:12px}
@@ -114,6 +119,7 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
  .pics,.pics.two{grid-template-columns:minmax(0,1fr)}
  .pics.tall{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}
  .pics.tall p{font-size:14px;line-height:1.65}.pics.tall h3{font-size:17px}
+ .notes{grid-template-columns:minmax(0,1fr)}
  .visa{grid-template-columns:minmax(0,1fr);gap:14px}.visa>div{padding:20px}
  .wx{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.wx .cold{padding-inline:14px}.pack{grid-template-columns:minmax(0,1fr);gap:18px}
  .six{gap:28px 14px}.six figure{grid-column:span 3}.six .w{grid-column:span 6}
@@ -133,7 +139,7 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
   <p class="when"><span class="nb">越南岘港 &amp; 会安</span><span class="nb">2027年1月1日—1月4日</span><span class="nb">四天三晚</span></p>
  </div>
 </header>
-<nav aria-label="页面导航"><div><a href="#overview">总览</a><a href="#visa">签证</a><a href="#weather">天气</a><a href="#day1">1月1日</a><a href="#day2">1月2日</a><a href="#day3">1月3日</a><a href="#day4">1月4日</a><a href="#hotel">住宿</a><a href="#flight">航班用车</a></div></nav>
+<nav aria-label="页面导航"><div><a href="#overview">总览</a><a href="#visa">签证</a><a href="#day1">1月1日</a><a href="#day2">1月2日</a><a href="#day3">1月3日</a><a href="#day4">1月4日</a><a href="#hotel">住宿</a><a href="#flight">航班用车</a><a href="#notes">注意事项</a><a href="#weather">天气</a></div></nav>
 <main>
 <section id="overview"><div class="in">
  <h2>行程总览</h2>
@@ -163,19 +169,6 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
  </div>
 </div></section>
 
-<section id="weather"><div class="in">
- <h2><span class="nb">请带一件外套，</span><span class="nb">巴拿山上会冷</span></h2>
- <p class="wl">四天都可能下雨。会安温暖湿润，巴拿山顶海拔约1,450米，比会安低约10°C，有风有雨时体感更凉。</p>
- <p class="say" style="margin-top:14px">备注：一般为短时降雨</p>
- <div class="wx"><div class="d"><p>1月1日 · 会安</p><strong>22–26°C</strong><p>小雨，降雨概率83%</p></div><div class="d cold"><p>1月2日 · 巴拿山上午</p><strong>13–15°C</strong><p>有雨多云，降雨概率99%；会安 22–26°C，小雨</p></div><div class="d"><p>1月3日 · 会安</p><strong>22–25°C</strong><p>小雨，降雨概率100%</p></div><div class="d"><p>1月4日 · 会安</p><strong>22–26°C</strong><p>小雨，降雨概率92%</p></div></div>
- <div class="pack">
-  <div><h3>上巴拿山</h3><p>防风防水外套，内搭薄毛衣或抓绒；穿防滑、不怕湿的鞋。</p></div>
-  <div><h3>会安与酒店</h3><p>短袖或薄长袖即可，早晚和船上加一件薄外套。</p></div>
-  <div><h3>随身必备</h3><p>折叠伞或轻便雨衣，再带一双替换的鞋袜。</p></div>
- </div>
- <p class="note">预报查询于2026年12月30日，出发前请再看一次最新天气。数据来源：<a href="https://open-meteo.com/">Open-Meteo</a>（CC BY 4.0），并与挪威气象局 <a href="https://www.met.no/">MET Norway</a> 的巴拿山预报核对。</p>
-</div></section>
-
 <section id="day1">
  <img class="lead" src="img/merchant.jpg" alt="暮色中的酒店 The Merchant 餐厅">
  <div class="in"><div class="day">
@@ -201,7 +194,7 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
  <div class="in"><div class="day">
   <div><p class="date">Day 2｜1月2日 周六</p><h2><span class="nb">云端之旅与</span><span class="nb">秋盆河畔晚宴</span></h2>
    <p>上午重点游览巴拿山，保留最经典的佛手金桥、高山缆车和法式小镇，不必把整个景区玩遍。</p>
-   <p class="say">山上约13–15°C，可能下雨，请带外套和雨具</p>
+   <p class="say">山上约13–15°C，可能下雨，请带外套和雨具（<a href="#weather" style="color:inherit">看天气</a>）</p>
    <p class="say">晚宴 Dress Code：白色或米色</p></div>
   <ol class="line">
    <li><time>06:30–07:15</time><p>酒店早餐</p></li>
@@ -267,7 +260,7 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
  <div class="in">
   <div class="stay">
    <div><p class="date">住宿安排</p><h2>Namia River Retreat</h2><p>Wellness Inclusive Resort Hoi An</p></div>
-   <div><p class="say">1月1日—1月4日，连续三晚</p><p>酒店共有60栋私人泳池别墅，主打越南传统草本疗愈及身心度假体验。</p></div>
+   <div><p>酒店共有60栋私人泳池别墅，主打越南传统草本疗愈及身心度假体验。</p></div>
   </div>
   <div class="six">
    <figure class="w"><img src="img/villa.jpg" alt="别墅私人泳池"><figcaption><b>私人泳池别墅</b>图为酒店别墅实景，入住房型以实际预订为准</figcaption></figure>
@@ -292,9 +285,31 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
   </div>
   <div class="car"><img src="img/bus.jpg" alt="行驶中的白色 THACO Universe 客车"><div><h3>全程用车</h3><dl><dt>用车</dt><dd>15–19座商务车</dd><dt>车型</dt><dd>THACO / UNIVERSE</dd></dl><p class="cr">图为 THACO Universe 车型示意，实际车辆以当天安排为准。</p></div></div>
   <p class="cr">航班时间以各机场当地时间为准。车程为规划估算，尚未核实实时路况。</p>
-  <p class="cr">图片来源：酒店、SPA、游船、竹篮船及古镇街景 © Namia River Retreat（官方媒体图库）。佛手金桥 <a href="https://commons.wikimedia.org/wiki/File:Golden_Bridge_above_the_clouds_Ba_Na_Hills_Da_Nang_Vietnam.jpg">Vivu Vietnam</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>；春卷 <a href="https://commons.wikimedia.org/wiki/File:%E6%98%A5%E5%8D%B7%E6%BB%A8%E6%B5%B7_Spring_Roll_with_B%C3%A1nh_h%E1%BB%8Fi_Rice_Vermicelli_Cake_-_Pho_Hoang_Dakao_AUD10_(3667392193).jpg">Alpha</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>；灯笼 <a href="https://www.flickr.com/photos/7831824@N04/26401492244">Bex Walton</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>；高楼面 <a href="https://commons.wikimedia.org/wiki/File:Cao_l%E1%BA%A7u_H%E1%BB%99i_An_(2024).jpg">Chainwit.</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；古镇河畔 <a href="https://www.flickr.com/photos/85675121@N04/12810913854">Nguyen Duc Loi</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>；客车 <a href="https://commons.wikimedia.org/wiki/File:Pegas_79B_01206_(23650969646).jpg">KK70088</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>；岘港海湾 <a href="https://commons.wikimedia.org/wiki/File:Ba_Na_Hills_and_Da_Nang_-_DaNang10237.jpg">lumoplank</a>，CC0。 图片经缩放裁切。</p>
  </div>
 </section>
+<section id="notes"><div class="in">
+ <h2>注意事项</h2>
+ <div class="notes">
+  <div><h3>起飞前</h3><dl><dt>护照原件</dt><dd>检查有效期，一般需在入境后仍有6个月以上。</dd><dt>越南入境预申报</dt><dd>免费，抵达前3天内在 <a href="https://prearrival.immigration.gov.vn">prearrival.immigration.gov.vn</a> 填写并保存二维码。各方对岘港是否强制说法不一，建议先填好。它不能代替签证。</dd><dt>充电宝</dt><dd>2027年1月1日起，酷航每人最多带2个，每个不超过100Wh。只能随身带，不能托运，机上不能使用或充电。</dd></dl></div>
+  <div><h3>在越南</h3><dl><dt>不要带电子烟</dt><dd>越南禁止电子烟和加热烟，游客也不例外，使用者会被罚款并销毁。</dd><dt>现金与网络</dt><dd>备少量越南盾，用于夜市和小费；提前开通漫游或 eSIM。</dd><dt>泳衣与衣着</dt><dd>别墅有私人泳池，请带泳衣；1月2日晚宴带一套白色或米色服装。</dd><dt>常用药与防蚊</dt><dd>带好个人药品、晕车晕船药和驱蚊液。有过敏或忌口请提前告诉组织者。</dd></dl></div>
+  <div><h3>回新加坡</h3><dl><dt>SG Arrival Card</dt><dd>1月2日至4日之间在 <a href="https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card">ICA 官网</a> 免费提交。新加坡公民、PR和长期准证持有者乘飞机返回也要填。</dd><dt>行李</dt><dd>樟宜和岘港都要留足托运时间，贵重物品随身携带。</dd></dl></div>
+ </div>
+ <p class="note">入境与航空规定查询于2026年12月30日，以官方和航空公司最新公告为准。</p>
+</div></section>
+
+<section id="weather"><div class="in">
+ <h2><span class="nb">请带一件外套，</span><span class="nb">巴拿山上会冷</span></h2>
+ <p class="wl">四天都可能下雨。会安温暖湿润，巴拿山顶海拔约1,450米，比会安低约10°C，有风有雨时体感更凉。</p>
+ <p class="say" style="margin-top:14px">备注：一般为短时降雨</p>
+ <div class="wx"><div class="d"><p>1月1日 · 会安</p><strong>22–26°C</strong><p>小雨，降雨概率83%</p></div><div class="d cold"><p>1月2日 · 巴拿山上午</p><strong>13–15°C</strong><p>有雨多云，降雨概率99%；会安 22–26°C，小雨</p></div><div class="d"><p>1月3日 · 会安</p><strong>22–25°C</strong><p>小雨，降雨概率100%</p></div><div class="d"><p>1月4日 · 会安</p><strong>22–26°C</strong><p>小雨，降雨概率92%</p></div></div>
+ <div class="pack">
+  <div><h3>上巴拿山</h3><p>防风防水外套，内搭薄毛衣或抓绒；穿防滑、不怕湿的鞋。</p></div>
+  <div><h3>会安与酒店</h3><p>短袖或薄长袖即可，早晚和船上加一件薄外套。</p></div>
+  <div><h3>随身必备</h3><p>折叠伞或轻便雨衣，再带一双替换的鞋袜。</p></div>
+ </div>
+ <p class="note">预报查询于2026年12月30日，出发前请再看一次最新天气。数据来源：<a href="https://open-meteo.com/">Open-Meteo</a>（CC BY 4.0），并与挪威气象局 <a href="https://www.met.no/">MET Norway</a> 的巴拿山预报核对。</p>
+</div></section>
 </main>
+<footer><div class="in"><p class="cr">图片来源：酒店、SPA、游船、竹篮船及古镇街景 © Namia River Retreat（官方媒体图库）。佛手金桥 <a href="https://commons.wikimedia.org/wiki/File:Golden_Bridge_above_the_clouds_Ba_Na_Hills_Da_Nang_Vietnam.jpg">Vivu Vietnam</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>；春卷 <a href="https://commons.wikimedia.org/wiki/File:%E6%98%A5%E5%8D%B7%E6%BB%A8%E6%B5%B7_Spring_Roll_with_B%C3%A1nh_h%E1%BB%8Fi_Rice_Vermicelli_Cake_-_Pho_Hoang_Dakao_AUD10_(3667392193).jpg">Alpha</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>；灯笼 <a href="https://www.flickr.com/photos/7831824@N04/26401492244">Bex Walton</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>；高楼面 <a href="https://commons.wikimedia.org/wiki/File:Cao_l%E1%BA%A7u_H%E1%BB%99i_An_(2024).jpg">Chainwit.</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；古镇河畔 <a href="https://www.flickr.com/photos/85675121@N04/12810913854">Nguyen Duc Loi</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>；客车 <a href="https://commons.wikimedia.org/wiki/File:Pegas_79B_01206_(23650969646).jpg">KK70088</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>；岘港海湾 <a href="https://commons.wikimedia.org/wiki/File:Ba_Na_Hills_and_Da_Nang_-_DaNang10237.jpg">lumoplank</a>，CC0。 图片经缩放裁切。</p></div></footer>
 </body>
 </html>
