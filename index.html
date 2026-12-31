@@ -94,6 +94,12 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,72px)}
 .panel{background:var(--stone);padding:clamp(20px,2.6vw,32px)}.panel .line{margin-top:16px}
 .dark{background:var(--deep);color:#fff}.dark h3{font-size:clamp(22px,2.4vw,28px);line-height:1.45;margin:6px 0 12px}.dark img{aspect-ratio:16/9;margin-top:20px}
+.acts{margin-top:clamp(40px,5vw,72px)}.acts h3{font-size:clamp(22px,2.4vw,28px)}
+.acts table{width:100%;border-collapse:collapse;margin-top:12px;text-align:left}
+.acts th,.acts td{padding:11px 16px 11px 0;border-bottom:1px solid var(--line);vertical-align:top;font-weight:400}
+.acts thead th{font-size:14px;color:var(--soft)}.acts tbody th{font-family:var(--serif);font-weight:600;color:var(--deep);padding-top:26px}
+.acts td:first-child{width:24%;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}.acts td:last-child,.acts th:last-child{padding-right:0}.acts td:last-child{width:22%}
+.acts td small{display:block;color:var(--soft)}.acts .note a{color:inherit}
 .fam{margin-top:36px;border-block:1px solid var(--line);padding:16px 0}.fam b{margin-right:1em}
 .pics h3{margin-top:16px}.pics p{margin-top:6px;font-size:15px;color:#3d4743}
 
@@ -121,6 +127,7 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
  .four{grid-template-columns:minmax(0,1fr);gap:18px}
  .four a{display:grid;grid-template-columns:34% minmax(0,1fr);gap:0 16px;align-items:center}
  .four img{aspect-ratio:1}.four h3{margin-top:0}
+ .acts td{font-size:15px;padding-right:12px}
  .two{grid-template-columns:minmax(0,1fr)}
  .pics,.pics.two{grid-template-columns:minmax(0,1fr)}
  .pics.tall{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}
@@ -231,8 +238,8 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
   <div><p class="date">Day 3｜1月3日 周日</p><h2><span class="nb">在地体验，</span><span class="nb">战略共创，</span><span class="nb">裸心之夜</span></h2>
    <p>上午走进当地生活，下午集中开会，晚上放下角色，坦诚交流。</p></div>
   <ol class="line">
-   <li><time>06:15–07:00</time><p>酒店竹制自行车乡村骑行<br><small>自愿参加</small></p></li>
-   <li><time>07:30–08:00</time><p>酒店越式养生运动<br><small>自愿参加</small></p></li>
+   <li><time>06:00–06:45</time><p>酒店竹制自行车乡村骑行<br><small>自愿参加</small></p></li>
+   <li><time>07:30–08:00</time><p>酒店正念漫步<br><small>自愿参加</small></p></li>
    <li><time>08:00–09:00</time><p>酒店早餐</p></li>
    <li class="key"><time>09:00–10:15</time><p>七亩椰林、越南传统竹篮船体验</p></li>
    <li class="key"><time>10:30–12:30</time><p>90分钟SPA<br><small>分批安排</small></p></li>
@@ -270,9 +277,9 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
   <div><p class="date">Day 4｜1月4日 周一</p><h2><span class="nb">慢享清晨，</span><span class="nb">满载而归</span></h2>
    <img class="side" src="img/morning.jpg" alt="清晨河畔练习越式养生运动"></div>
   <ol class="line">
-   <li><time>06:15–06:45</time><p>酒店乡村骑行<br><small>自愿参加</small></p></li>
+   <li><time>06:00–06:45</time><p>酒店乡村骑行<br><small>自愿参加</small></p></li>
    <li><time>06:45–07:30</time><p>酒店早餐</p></li>
-   <li><time>07:30–08:00</time><p>越式养生运动、酒店自由活动</p></li>
+   <li><time>07:30–08:00</time><p>酒店正念漫步、自由活动</p></li>
    <li><time>08:00–08:30</time><p>退房、整理行李</p></li>
    <li class="key"><time>08:30</time><p>前往岘港机场</p></li>
    <li class="key"><time>12:05–16:00<small>各机场当地时间</small></time><p>TR521 返回新加坡</p></li>
@@ -297,6 +304,17 @@ small{font-size:14px;color:var(--soft)}time small{display:block;font-size:13px;l
    <figure><img src="img/yoga.jpg" alt="酒店瑜伽室"><figcaption><b>晨间瑜伽、冥想</b>及越式养生运动</figcaption></figure>
   </div>
   <p class="note">以上为酒店特色权益，具体以此次预订房价权益为准。</p>
+  <div class="acts" id="activities">
+   <h3>酒店特色活动</h3>
+   <p>按兴趣自由参加，不需要统一行动。</p>
+   <div class="tw"><table>
+    <thead><tr><th scope="col">时间</th><th scope="col">活动</th><th scope="col">推荐日期</th></tr></thead>
+    <tbody><tr><th colspan="3" scope="rowgroup">清晨与上午</th></tr><tr><td>06:00–06:45</td><td>竹制自行车乡村骑行</td><td>3日、4日</td></tr><tr><td>07:30–08:00</td><td>正念漫步</td><td>3日、4日</td></tr><tr><td>08:00–08:45</td><td>晨间瑜伽<small>可替代早间活动</small></td><td>3日</td></tr><tr><td>08:30–09:00</td><td>儿童喂锦鲤</td><td>3日</td></tr><tr><td>09:15–09:30</td><td>祈愿树仪式<small>留在酒店的人员</small></td><td>3日</td></tr><tr><td>11:00–12:00</td><td>儿童环保手工课堂<small>留在酒店的家属</small></td><td>2日、3日</td></tr></tbody>
+    <tbody><tr><th colspan="3" scope="rowgroup">下午与傍晚</th></tr><tr><td>14:00–14:30</td><td>酒店竹篮船体验<small>随行家属</small></td><td>2日</td></tr><tr><td>16:00–17:00</td><td>双人瑜伽<small>随行家属（团队此时开会）</small></td><td>3日</td></tr><tr><td>17:00–18:00</td><td>日落游船<small>随行家属（团队此时开会）</small></td><td>3日</td></tr><tr><td>18:00–18:45</td><td>舒缓拉伸与呼吸瑜伽<small>会后休整时可参加</small></td><td>3日</td></tr><tr><td>18:45–19:00</td><td>传统点灯祈福仪式</td><td>3日</td></tr></tbody>
+    <tbody><tr><th colspan="3" scope="rowgroup">夜间与预约</th></tr><tr><td>20:00–20:45</td><td>睡眠瑜伽</td><td>自由选择</td></tr><tr><td>每晚</td><td>房间私人草本泡浴及安睡茶</td><td>1日–3日</td></tr><tr><td>提前预约</td><td>90分钟SPA<small>1日、2日灵活安排</small></td><td>优先3日</td></tr></tbody>
+   </table></div>
+   <p class="note">日期均为2027年1月。活动时间按<a href="https://namiariverretreat.com/EXPERIENCES/">酒店官方活动日历</a>整理，查询于2026年12月31日；草本泡浴和SPA不在日历内，以酒店确认为准。当天如有变动，以酒店通知为准。</p>
+  </div>
  </div>
 </section>
 
